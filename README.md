@@ -1,136 +1,66 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Shubh+Somani+%F0%9F%91%8B;AI%2FML+Engineer;Self-Hosting+Enthusiast;Building+from+concept+%E2%86%92+production" alt="Typing SVG" />
+# Shubh Somani
+
+### AI systems engineer building self-hosted RAG, agents, and automation
+
+**I take AI systems from bare metal to browser.**
+
+[Portfolio](https://shubhsomani.tech) · [LinkedIn](https://www.linkedin.com/in/shubh-somani/) · [X](https://x.com/ShubhSomaniYT) · [Email](mailto:shubhsomani098@gmail.com)
+
+**10+ live services** · **5 domains** · **28+ projects** · **zero recurring infrastructure cost**
 
 </div>
 
-<p align="center">
-  <samp>
-    CS @ Manipal University Jaipur &nbsp;·&nbsp; AI/ML & Computer Vision &nbsp;·&nbsp; Homelab tinkerer<br>
-    <b>28 projects</b> documented &nbsp;·&nbsp; <b>10+</b> self-hosted services &nbsp;·&nbsp; <b>5</b> domains running
-  </samp>
-</p>
+## What I do
 
-<br>
+- **Reliable AI systems:** RAG, retrieval evaluation, agent workflows, model routing, safety, and observability.
+- **Owned AI infrastructure:** Proxmox, LXC/VMs, Docker, Coolify, local inference, private networking, and self-hosted data services.
+- **Useful automation:** scheduled agents, event-driven workflows, APIs, and products that solve real operational problems.
 
-<p align="center">
-  <a href="https://shubhsomani.tech"><img src="https://img.shields.io/badge/Portfolio-shubhsomani.tech-58A6FF?style=for-the-badge&logo=svelte&logoColor=white"></a>
-  <a href="https://x.com/ShubhSomaniYT"><img src="https://img.shields.io/badge/X-@ShubhSomaniYT-1DA1F2?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="mailto:shubhsomani098@gmail.com"><img src="https://img.shields.io/badge/Email-shubhsomani098@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+I learn by building, deploying, breaking, measuring, and operating complete systems—not by stopping at the notebook demo.
 
-<br>
+## Selected systems
 
----
+| System | What it proves | Evidence |
+|---|---|---|
+| [FullRag-Plus](https://github.com/ShubhxYT/FullRag-Plus) | Evaluated RAG beyond the happy path | FastAPI + React + pgvector, daily Precision@k/Recall@k/MRR/NDCG checks, provider fallback, 13 debug views |
+| [HappyNest](https://github.com/ShubhxYT/HappyNest-website) | Product, AI, and infrastructure ownership | Live farm-stay site, AI concierge, lead capture, SSE streaming, self-hosted deployment |
+| [DualSense → PS4 bridge](https://github.com/ShubhxYT/rpi-dualsense-ps4-bridge) | Embedded/Linux systems engineering | Authenticated USB gadget, Bluetooth input, guided installer, runtime safety gate, recovery path |
+| [MemO-Al](https://github.com/ShubhxYT/MLOps-and-Al-Infra-internship) | Local-first agents with bounded tool use | Faster-Whisper, structured intents, path-safe file operations, Docker + Coolify |
+| [ERGOSPHERE](https://github.com/ShubhxYT/ERGOSPHERE-Book-Insight) | Full-stack AI product delivery | Live Django + React RAG platform with ChromaDB, scraping, recommendations, and sourced Q&A |
+| [Computer Vision Toolkit](https://github.com/ShubhxYT/Computer-Vision) | Applied CV range | YOLOv8 tracking/counting, Indian plate OCR, pose/hand tracking, face mesh, document scanning |
 
-### 🧠 About Me
+## From bare metal to browser
 
-<table><tr><td>
+```text
+Repurposed hardware
+  → Proxmox + LXC/VMs
+  → Docker + Coolify + private networking
+  → PostgreSQL/pgvector + Supabase + Ollama
+  → FastAPI + LangGraph + evaluation/observability
+  → React/Next.js interfaces used on real domains
+```
 
-- 🔭 Building **AI agents** that operate semi-autonomously — from RAG pipelines to multi-agent orchestration
-- 🏠 Running a full **homelab**: Proxmox hypervisor, Docker Swarm, TrueNAS, Coolify, FRP tunneling, Tailscale mesh
-- 🎯 Focused on taking AI from **notebook → production** — deployment, infra, monitoring, the whole stack
-- 💡 Love projects at the intersection of **AI × infrastructure × automation**
-- 📝 Document everything — my [portfolio repo](https://github.com/ShubhxYT/portfolio) has deep-dive writeups on every project
-
-</td></tr></table>
-
-<br>
-
----
-
-### ⚡ Stats
+My homelab is an AI systems lab: a place to test privacy, deployment, recovery, latency, provider failures, and operating cost under real constraints.
 
 <p align="center">
-  <a href="https://github.com/ShubhxYT">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ShubhxYT&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ShubhxYT&layout=compact&theme=github_dark&hide_border=true&langs_count=8&hide=jupyter%20notebook" />
-  </a>
+  <img src="assets/homelab-architecture.png" alt="Sanitized homelab architecture" width="850" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShubhxYT&theme=github-dark&hide_border=true" />
-</p>
+## Current technical focus
 
-<br>
+- Retrieval quality and continuous RAG evaluation
+- Reliable agent workflows with checkpoints and human boundaries
+- Local-first inference and self-hosted AI infrastructure
+- Python/FastAPI backends with PostgreSQL, pgvector, and observable deployments
 
----
+## Open to
 
-### 🛠️ Stack
+- Founding-engineer, applied-AI, and technical internship conversations
+- Scoped RAG, agent, automation, and self-hosted AI builds
+- Open-source collaboration around AI infrastructure and developer tooling
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,react,nextjs,postgres,docker,kubernetes,linux,git,githubactions,tensorflow,pytorch,opencv,fastapi,flask,nginx,arduino,raspberrypi,cloudflare&perline=10" />
-</p>
+If you are building something ambitious at the intersection of AI and systems, [email me](mailto:shubhsomani098@gmail.com) or start with the work at [shubhsomani.tech](https://shubhsomani.tech).
 
-<details>
-<summary><b>🔍 by domain</b></summary>
-<br>
-
-| AI / ML | DevOps / Infra | Web / Full-Stack | Hardware |
-|---------|---------------|------------------|----------|
-| LangChain · LangGraph | Proxmox · Docker · Coolify | Next.js · React · FastAPI | Arduino · Raspberry Pi |
-| RAG · Hybrid Retrieval | FRP · Tailscale · Cloudflare | TypeScript · PostgreSQL | Sensors · Serial Comms |
-| PyTorch · scikit-learn | TrueNAS · Nginx · Caddy | Supabase · pgvector | Servo · Actuators |
-| YOLOv8 · MediaPipe | GitHub Actions · CI/CD | SSE Streaming · WebSockets | IoT Dashboards |
-| HuggingFace · Ollama | ZFS · Samba · NFS | Prisma · Alembic · RLS | ESP32 |
-
-</details>
-
-<br>
-
----
-
-### 🏠 Homelab & Infrastructure
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,cloudflare,githubactions&perline=5" />
-</p>
-
-<p align="center">
-  <img src="assets/homelab-architecture.png" alt="Homelab Architecture" width="800" />
-</p>
-
-<details>
-<summary><b>🔧 services I self-host</b></summary>
-<br>
-
-- **Coolify** — automated deployments with auto-SSL
-- **Nextcloud** — files, calendar, Talk for team chat
-- **Immich** — Google Photos alternative (300GB+ media)
-- **Jellyfin** — media server for movies/shows
-- **Supabase** — PostgreSQL + auth + realtime
-- **qBittorrent** — media acquisition, Jackett search
-- **SearXNG** — private, self-hosted search engine
-- **n8n** — workflow automation
-- **Hermes AI Agent** — autonomous infra management
-
-</details>
-
-<br>
-
----
-
-### 🎯 Currently
-
-- 🤖 Building **autonomous AI agents** with Hermes for homelab management
-- 📚 Deep-diving into **agentic architectures** — tool-use, memory, planning
-- 🏗️ Expanding the homelab — more services, better monitoring, full automation
-- ✍️ Writing in-depth project postmortems in my [portfolio](https://github.com/ShubhxYT/portfolio)
-
-<br>
-
----
-
-<p align="center">
-  <samp>
-    <i>"The best way to learn is to build something real, deploy it, break it, and fix it."</i>
-  </samp>
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShubhxYT&color=58A6FF&style=flat-square&label=profile+views" />
-</p>
-
-</div>
+> The best way to learn is to build something real, deploy it, break it, and fix it.
